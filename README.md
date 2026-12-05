@@ -1,12 +1,8 @@
-## AMK Robotic Arm
+## Robotic Arm
 
-**Wireless Mobile-Controlled Robotic Arm** is a university project developed in 2024 at the **University of Baghdad, Department of Computer Engineering**.
+This is a 4-DOF articulated robotic arm, developed as a university project in 2024 at the **University of Baghdad, Department of Computer Engineering**.
 
-The project is a robotic arm that can be controlled wirelessly using a mobile app. The app sends commands to an Arduino through Bluetooth, and the Arduino moves the arm's joints accordingly.
-
-### How It Works
-
-**Mobile App → Bluetooth → Arduino → Robotic Arm**
+The robotic arm is controlled wirelessly using a mobile app. The app sends commands to an Arduino through Bluetooth, and the Arduino moves the arm's joints accordingly.
 
 The mobile app was created using [MIT App Inventor](https://appinventor.mit.edu/), while the Arduino controls the arm's servo motors through a servo driver.
 
